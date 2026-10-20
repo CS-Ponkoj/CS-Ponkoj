@@ -21,7 +21,7 @@ Available for **AI/ML research, applied scientist, and machine learning engineer
 | Area | Evidence | Context |
 | :--- | :--- | :--- |
 | Research | **6 peer-reviewed papers** | Published research contributions |
-| Research | **160+ citations** | Citation count as of July 2026 |
+| Research | **170+ citations** | Citation count as of July 2026 |
 | Research | **NSF-funded work** | AI-assisted robotics education research |
 | Education | **100+ students** | Supported through AI-assisted robotics learning experiences |
 | Biomedical ML | **50% less calibration effort** | Biomedical pump calibration optimization |
