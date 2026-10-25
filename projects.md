@@ -8,9 +8,9 @@ Selected research, open-source, and production projects are organized by evidenc
 
 | Dates | System | Scope | Evidence |
 |---|---|---|---|
-| Aug 2022–Present | **AI-Assisted TDD for Robotics Learning** | Automated evaluation, telemetry, ROS2/Gazebo simulation, guardrailed LLM tutoring | [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
+| Aug 2022–Present | **Robotics Programming Lab** | Six versioned Python/ROS 2 assignments, test-based grading, quizzes, Instructor Studio, and research exports | [Live app](https://rpl.ponkoj.com/app) · [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
 | Ongoing | **Autonomous Robot Environment** | MuJoCo navigation simulation, sensing, dynamic obstacles, safety intervention, Gymnasium | [Case study](./docs/autonomous-robot-environment.md) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
-| Ongoing research | **Gait Phase Classification** | Temporal models, subject-independent splits, provisional labels, annotation QA | [Case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/Gait-Phase-Classification) |
+| Ongoing research | **Gait Phase Classification** | Temporal models, subject-independent splits, provisional labels, annotation QA | [Case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification) |
 | May 2026–Present | **AI-Assisted PCB Design** | Natural-language requirements, validated hardware artifacts, interactive review | [Case study](./docs/ai-assisted-pcb-design.md) · [Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Repository](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design) |
 | Nov 2025–Dec 2025 | **Hate and Threat Detection in Digital Forensics** | OCR, OpenCLIP, DeBERTa, evidence routing, auditable score fusion | [Case study](./docs/multimodal-forensics-ai.md) · [Repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics) |
 | Jun 2021–Aug 2022 | **Property Valuation and Geospatial Risk** | CatBoost, ResNet152V2, PostGIS, AWS, multimillion-record pipelines | [Case study](./docs/production-ml-real-estate.md) · [Experience](./experience.md#machine-learning-engineer--data-team-lead) |
@@ -19,7 +19,7 @@ Selected research, open-source, and production projects are organized by evidenc
 
 ## Research System
 
-### AI-Assisted TDD for Robotics Learning
+### Robotics Programming Lab
 
 An NSF-funded research platform combining browser-based robotics programming, automated evaluation, behavioral telemetry, ROS2/Gazebo simulation, and guardrailed LLM tutoring.
 
@@ -27,7 +27,7 @@ An NSF-funded research platform combining browser-based robotics programming, au
 - **Measures:** pass rates, attempts, time-to-recovery, edit-run cycles, accuracy, robustness, and learner experience
 - **Scale:** deployed learning components supporting 100+ students
 - **Status:** active development and experimental evaluation in progress
-- **Tech:** Python, FastAPI, Flutter, PostgreSQL/Neon, ROS2, Gazebo, OpenAI APIs, automated testing, learning analytics
+- **Tech:** Python, FastAPI, Flutter, PostgreSQL, Docker, ROS 2 Jazzy, Cloudflare Tunnel, Caddy, optional OpenAI tutoring
 
 [Read the case study](./docs/ai-assisted-robotics-platform.md)
 
@@ -53,7 +53,7 @@ A temporal gait research pipeline using CASIA-C thermal silhouettes and four pro
 - **Status:** deterministic labels remain provisional; model agreement with these targets does not establish anatomical gait-phase accuracy
 - **Tech:** Python, PyTorch, temporal modeling, attention, CASIA silhouettes, data QA
 
-[Read the case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/Gait-Phase-Classification)
+[Read the case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification)
 
 ## Generative AI and Engineering Automation
 
@@ -120,6 +120,23 @@ Professional work at Consynsys Technologies using time-series forecasting and op
 - Designed AWS/GCP data and AI workflows for scalable processing and engineering analysis
 
 [Read the case study](./docs/biomedical-ml.md)
+
+## Application Engineering
+
+### Pitchfeed
+
+A web project at [sm.ponkoj.com](https://sm.ponkoj.com/) whose public landing metadata describes a place for early-stage founders to meet accredited angel investors. The site is linked here as ongoing work; account flows, investment activity, and production readiness were not verified in this profile review.
+
+### Lumen TV Launcher
+
+An ad-free Android/Google TV home screen with a winter scene, animated weather and lighting, favourites, recent apps, app management, and remote-friendly settings.
+
+- Optional weather and local-network background-photo upload
+- Home-button integration through an optional accessibility service
+- Source build and install instructions, with a documented TCL Google TV test device and Android TV emulator
+- **Scope:** device support beyond the documented environments requires separate testing
+
+[Repository](https://github.com/CS-Ponkoj/lumen-tv-launcher) · [Releases](https://github.com/CS-Ponkoj/lumen-tv-launcher/releases)
 
 ## Open-Source ML Tooling
 

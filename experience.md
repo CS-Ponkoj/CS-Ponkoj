@@ -22,7 +22,8 @@ My work spans AI/ML research, intelligent learning systems, production machine l
 **University of Nevada, Reno · Reno, Nevada · Aug 2022–Present**
 
 - Developed an NSF-funded AI/ML learning and assessment platform integrating Python-based automated evaluation, telemetry, supervised ML, guardrailed LLM tutoring, and personalized analytics; the platform continues to evolve, with experimental evaluation in progress.
-- Evolved Robotics Programming Lab with a FastAPI backend, Flutter frontend, shared PostgreSQL/Neon data, and a separate code sandbox; automated tests remain the grading authority and AI tutoring is optional.
+- Delivered six versioned assignments, server-side Python/ROS 2 grading, quizzes, an input playground, and Instructor Studio with participant-coded research exports.
+- Evolved Robotics Programming Lab with a FastAPI backend, Flutter frontend, PostgreSQL data, and a separate code sandbox; automated tests remain the grading authority and AI tutoring is optional.
 - Applied Q-learning, PPO, and DQN methods and contributed to world-model/video-generation training and sim-to-real transfer research.
 - Collected and analyzed physical-robot HRI data using NAO, ROS, speech recognition, NLP, spoken responses, and interaction logging.
 - Planned hypothesis-driven experiments using pass rates, attempts, time-to-recovery, edit-run cycles, and learning outcomes to measure intervention impact.

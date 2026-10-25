@@ -1,59 +1,39 @@
-# AI-Assisted TDD for Robotics Learning
+# Robotics Programming Lab
 
-[Back to Projects](../projects.md) · [Back to README](../README.md) · [Related IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417)
+[Back to Projects](../projects.md) · [Back to README](../README.md) · [Live app](https://rpl.ponkoj.com/app)
 
-| | |
-|---|---|
-| **Context** | NSF-funded research, University of Nevada, Reno |
-| **Role** | Graduate Research Assistant |
-| **Timeline** | Aug 2022–Present |
-| **Users** | 100+ students |
-| **Status** | Active development; experimental evaluation in progress |
+A classroom and research platform for robotics programming, developed through NSF-funded research at the University of Nevada, Reno.
 
-## Problem
+## Student Workflow
 
-Robotics learners need timely, contextual help while writing code, interpreting test failures, running simulations, and debugging robot behavior. Traditional lab support does not always scale, while unrestricted generative-AI answers can bypass the learning process.
+- Six versioned assignments: four Python navigation exercises and two ROS 2 Jazzy exercises
+- Six course topics with lessons, diagrams, exercises, and server-graded quizzes
+- Browser code editor, terminal output, Results panel, progressive hints, and version-specific drafts
+- Ungraded input playground with route maps and polar VFH visualization
+- Temporary student demo that resets on refresh without saving progress
 
-## System
+## Grading and Instructor Tools
 
-The platform combines structured content, browser-based programming, automated evaluation, behavioral telemetry, ROS2/Gazebo simulation, and guardrailed LLM tutoring in one learning workflow.
+Public and server-only hidden tests determine assignment grades. Each submission runs in a resource-limited Docker container without network access. Optional AI tutoring is off by default and does not determine grades.
 
-```mermaid
-flowchart LR
-    A["Learner<br/>Browser / Flutter"] --> B["Learning API<br/>FastAPI"]
-    B --> C["Automated Evaluation<br/>Tests + Hidden Checks"]
-    C --> D["ROS2 / Gazebo<br/>Simulation"]
-    B --> E["Behavioral Telemetry<br/>Attempts + Recovery"]
-    C --> F["Guardrailed LLM Tutor"]
-    E --> F
-    F --> A
-```
+Instructor Studio supports assignment publishing, account management, assignment-version analytics, data-health checks, and CSV/Excel research exports using participant codes rather than login IDs.
 
-The current Robotics Programming Lab uses FastAPI, Flutter, shared PostgreSQL/Neon data, and a separate code sandbox. Automated tests determine grades; optional AI tutoring is off by default. ROS2/Gazebo supports related robotics exercises. Historical publications document earlier stages of the research.
+## Architecture
 
-## What I Built
+Flutter web communicates with FastAPI through Cloudflare Tunnel and Caddy at one public address. FastAPI stores accounts, versioned assignments, attempts, and study data in PostgreSQL 17 and dispatches Python or ROS 2 Jazzy grading containers.
 
-- Python-based automated evaluation with unit tests, hidden checks, pattern recognition, and real-time failure analysis
-- Behavioral telemetry for pass rates, attempts, time-to-recovery, edit-run cycles, stuck states, and learning outcomes
-- ROS2 and Gazebo workflows for simulation-supported robotics exercises
-- NLP and LLM pipelines that analyze code and learning context and provide guidance without exposing final solutions
-- Personalized analytics and recommendation workflows for learners, instructors, and research evaluation
-- Demonstrations, technical documentation, peer-reviewed papers, and stakeholder communication
+The live system is self-hosted. Local development uses a separate private Neon staging database. Production and staging are distinct environments.
 
-## Evaluation
+## Evaluation Status
 
-**Measures:** accuracy, efficiency, recovery, robustness, and learner experience
+The public repository documents the implemented platform and deployment. The broader research has supported 100+ students through robotics learning experiences; this does not establish usage of every current feature or measured learning gains. Learning-outcome and intervention claims require separate experimental evidence.
 
-The research uses hypothesis-driven evaluation across system and learning outcomes. Platform development and experimental evaluation are ongoing, so this case study does not present preliminary results as final conclusions.
-
-## Technology
-
-Python, FastAPI, Flutter, Dart, PostgreSQL/Neon, ROS2, Gazebo, OpenAI APIs, prompt engineering, automated testing, learning analytics, statistical analysis.
+This profile update reviewed public documentation and confirmed the site responds; it did not rerun classroom, grading, or deployment QA.
 
 ## Evidence
 
-- [IEEE FIE 2024: Unit Testing Framework for Self-Guided Personalized Online Robotics Learning](https://doi.org/10.1109/FIE61694.2024.10893417)
-- [ASEE 2024: Student-Centered Personalized Robotics Learning Framework](https://peer.asee.org/47002)
-- [Research and publication record](../research.md)
-
-- [Robotics Programming Lab repository](https://github.com/CS-Ponkoj/Robotics-Programming-Lab)
+- [Live application](https://rpl.ponkoj.com/app)
+- [Live release repository and architecture](https://github.com/CS-Ponkoj/Robotics-Programming-Lab-Live)
+- [IEEE FIE 2024 paper](https://doi.org/10.1109/FIE61694.2024.10893417)
+- [ASEE 2024 paper](https://peer.asee.org/47002)
+- [Research record](../research.md)

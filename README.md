@@ -48,13 +48,20 @@ flowchart TB
 
 | System | What I Built | Evidence |
 |---|---|---|
-| **AI-Assisted TDD for Robotics Learning** | Automated evaluation, behavioral telemetry, ROS2/Gazebo simulation, and guardrailed LLM tutoring | [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
+| **Robotics Programming Lab** | Six versioned Python/ROS 2 assignments, server-side grading, quizzes, an input playground, Instructor Studio, and optional AI tutoring | [Live app](https://rpl.ponkoj.com/app) · [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
 | **Autonomous Robot Environment** | MuJoCo office simulation, lidar/camera observations, dynamic obstacles, safety intervention, and a Gymnasium interface | [Case study](./docs/autonomous-robot-environment.md) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
-| **Gait Phase Classification** | Temporal modeling, subject-independent evaluation, provisional-label QA, and reproducible experiments | [Case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/Gait-Phase-Classification) |
+| **Gait Phase Classification** | Temporal modeling, subject-independent evaluation, provisional-label QA, and reproducible experiments | [Case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification) |
 | **AI-Assisted PCB Design** | Natural-language requirements transformed into validated BOM, pin map, netlist, power budget, and interactive design review | [Case study](./docs/ai-assisted-pcb-design.md) · [Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Repository](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design) |
 | **Multimodal Digital Forensics** | OCR, OpenCLIP, DeBERTa, modality-aware routing, and auditable score fusion | [Case study](./docs/multimodal-forensics-ai.md) · [Repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics) |
 | **Property Valuation and Geospatial Risk** | CatBoost valuation, ResNet152V2 classification, PostGIS analytics, and AWS ETL pipelines | [Case study](./docs/production-ml-real-estate.md) · [Experience](./experience.md#machine-learning-engineer--data-team-lead) |
 | **pandas-eda-check** | Reusable data-quality reports and dataset profile comparison for schema, quality, numeric, datetime, and categorical changes | [Case study](./docs/pandas-eda-check.md) · [PyPI](https://pypi.org/project/pandas-eda-check/) · [Repository](https://github.com/CS-Ponkoj/pandas_eda_check) |
+
+## More Projects and Public Repositories
+
+| Project | Focus | Explore |
+| :--- | :--- | :--- |
+| **Lumen TV Launcher** | Ad-free Android/Google TV home screen with animated scenes, favourites, app management, and optional weather | [Repository](https://github.com/CS-Ponkoj/lumen-tv-launcher) · [Releases](https://github.com/CS-Ponkoj/lumen-tv-launcher/releases) |
+| **Pitchfeed** | A web project whose public landing page introduces a meeting place for early-stage founders and accredited angel investors | [Visit site](https://sm.ponkoj.com/) |
 
 ## Evidence-Backed Capabilities
 
@@ -67,27 +74,26 @@ flowchart TB
 | **Computer Vision and Robotics** | ResNet152V2, ROS2, Gazebo, embedded systems, simulation, and human-robot interaction |
 | **Open-Source Data and ML Tooling** | Published PyPI package with tests and CI for data-quality assessment and profile comparison |
 
-## AI-Assisted Robotics Learning System
+## Robotics Programming Lab
 
 ```mermaid
 flowchart LR
-    A["Learner<br/>Browser / Flutter"] --> B["Learning API<br/>FastAPI"]
-    B --> C["Automated Evaluation<br/>Tests + Hidden Checks"]
-    C --> D["ROS2 / Gazebo<br/>Simulation"]
-    B --> E["Behavioral Telemetry<br/>Attempts + Recovery"]
-    C --> F["Guardrailed LLM Tutor"]
-    E --> F
-    F --> A
+    A["Student / Instructor<br/>Flutter web"] --> B["Cloudflare Tunnel + Caddy"]
+    B --> C["FastAPI"]
+    C --> D["PostgreSQL<br/>Assignments + Attempts"]
+    C --> E["Isolated Docker Runs<br/>Python / ROS 2 Jazzy"]
+    C --> F["Optional AI Tutoring<br/>Grades remain test-based"]
+    C --> G["Instructor Studio<br/>Analytics + Research Exports"]
 ```
 
-**Built:** FastAPI/Flutter workflows, test-based grading, shared PostgreSQL/Neon data, telemetry, simulation, and optional tutoring<br>
+**Built:** six versioned assignments, server-side Python/ROS 2 grading, topic quizzes, an input playground, Instructor Studio, and research exports<br>
 **Measures:** accuracy, efficiency, recovery, robustness, and learner experience<br>
-**Status:** active development; experimental evaluation in progress
+**Status:** [live classroom and research platform](https://rpl.ponkoj.com/app); learning-outcome evaluation remains in progress
 
 ## Selected Experience
 
 - **Graduate Research Assistant, University of Nevada, Reno** · Aug 2022–Present<br>
-  Developing Robotics Programming Lab with FastAPI, Flutter, PostgreSQL/Neon, automated grading, learning telemetry, and optional AI tutoring; contributing to robotics education and physical-robot HRI research.
+  Developing Robotics Programming Lab with FastAPI, Flutter, PostgreSQL, automated grading, learning telemetry, and optional AI tutoring; contributing to robotics education and physical-robot HRI research.
 - **Business Intelligence Developer, Tahoe Forest Health System** · Mar 2026–Jul 2026<br>
   Analyzed 426,759 referral records, resolved 98.38% of missing specialty values, and built SQL, ETL, dashboards, and Microsoft Fabric reporting workflows.
 - **AI Software Engineer Intern, Consynsys Technologies** · Jan 2024–May 2024<br>

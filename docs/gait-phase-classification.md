@@ -21,5 +21,5 @@ Python, PyTorch, temporal modeling, attention, CASIA silhouettes, data QA.
 
 ## Evidence
 
-- [Source repository](https://github.com/CS-Ponkoj/Gait-Phase-Classification)
+- [Source repository](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification)
 - [Portfolio case study](https://ponkoj.com/case-studies/gait-phase-classification)
