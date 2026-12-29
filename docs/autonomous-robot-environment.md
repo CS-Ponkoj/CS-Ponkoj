@@ -56,7 +56,7 @@ flowchart LR
 
 ## Status and Evaluation
 
-[![Simulated hybrid controller: 57 of 60 goals versus 54 of 60 map-enabled baseline; 19 of 20 held-out goals and zero observed hybrid collisions](./images/portfolio/navigation-benchmark.svg)](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
+[![Simulated hybrid controller: 57 of 60 goals versus 54 of 60 map-enabled baseline; 19 of 20 held-out goals and zero observed hybrid collisions](https://raw.githubusercontent.com/CS-Ponkoj/CS-Ponkoj/2a54cff7e6b72f621c685cd209bf9885e7d592d1/docs/images/portfolio/navigation-benchmark.svg)](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
 
 The project supports local navigation experiments and controller development. The public benchmark records 129 training and test runs across 13 model families. The best hybrid controller reached 57 of 60 goals with zero collisions in these simulated tests (19 of 20 on the held-out exam), compared with 54 of 60 for the map-enabled rule-based baseline.
 
