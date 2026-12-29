@@ -7,8 +7,8 @@ University of Nevada, Reno
 
 I develop and evaluate AI systems that connect research with working software. My work combines automated evaluation, behavioral telemetry, robot learning and simulation, multimodal evidence, and guardrailed LLM feedback with production machine learning. I focus on reproducible experiments, reliable system behavior, and measurable results.
 
-> [!NOTE]
-> **Open to opportunities:** AI/ML research · Research engineering · Applied scientist · Machine learning engineering.
+**Open to opportunities**<br>
+**AI/ML Research · Research Engineering · Applied Scientist · Machine Learning Engineering**
 
 **Explore:** [![Projects](https://img.shields.io/badge/Projects-Portfolio-2563EB?style=flat-square&logo=github&logoColor=white)](./projects.md)
 [![Research](https://img.shields.io/badge/Research-Publications-7C3AED?style=flat-square&logo=googlescholar&logoColor=white)](./research.md)
