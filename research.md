@@ -4,7 +4,7 @@
 
 My research develops intelligent systems that support learning, automated assessment, human-centered decision-making, robotics education, multimodal analysis, and optimization.
 
-![Publication record: six peer-reviewed publications, 170+ reported citations as of July 2026, and two selected recent preprints](./docs/images/portfolio/research.svg)
+![Publication record: six peer-reviewed publications, 170+ reported citations as of July 2026, and two selected recent preprints](https://raw.githubusercontent.com/CS-Ponkoj/CS-Ponkoj/051d2fa1bc368cb3887c1894ad15c7020793ba51/docs/images/portfolio/research.svg)
 
 [Publication details and citation record on Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
 
