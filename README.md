@@ -7,7 +7,8 @@ University of Nevada, Reno
 
 I develop and evaluate AI systems that connect research with working software. My work combines automated evaluation, behavioral telemetry, robot learning and simulation, multimodal evidence, and guardrailed LLM feedback with production machine learning. I focus on reproducible experiments, reliable system behavior, and measurable results.
 
-Open to **AI/ML research, research engineering, applied scientist, and machine learning engineering opportunities**.
+> [!NOTE]
+> **Open to opportunities:** AI/ML research · Research engineering · Applied scientist · Machine learning engineering.
 
 **Explore:** [![Projects](https://img.shields.io/badge/Projects-Portfolio-2563EB?style=flat-square&logo=github&logoColor=white)](./projects.md)
 [![Research](https://img.shields.io/badge/Research-Publications-7C3AED?style=flat-square&logo=googlescholar&logoColor=white)](./research.md)
@@ -18,7 +19,6 @@ Open to **AI/ML research, research engineering, applied scientist, and machine l
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ponkoj%20Shill-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ponkoj)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
 [![Email](https://img.shields.io/badge/Email-csponkoj%40gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:csponkoj@gmail.com)
-[![ORCID](https://img.shields.io/badge/ORCID-Research-84B819?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8963-5882)
 
 **Jump to:** [Featured work](#featured-work) · [Experience](#selected-experience) · [Publications](#selected-publications) · [Technical expertise](#technical-expertise)
 
@@ -58,21 +58,9 @@ More project case studies, alongside the two featured robotics systems above.
 
 **Architecture spotlight** · [Explore the full technical case study](./docs/ai-assisted-robotics-platform.md)
 
-```mermaid
-flowchart LR
-    A["Student / Instructor<br/>Flutter web"] --> B["Cloudflare Tunnel + Caddy"]
-    B --> C["FastAPI"]
-    C --> D["PostgreSQL<br/>Assignments + Attempts"]
-    C --> E["Isolated Docker Runs<br/>Python / ROS 2 Jazzy"]
-    C --> F["Optional AI Tutoring<br/>Grades remain test-based"]
-    C --> G["Instructor Studio<br/>Analytics + Research Exports"]
-    classDef entry fill:#dceaff,stroke:#80a7de,color:#173b66,stroke-width:1px;
-    classDef process fill:#f1f6fc,stroke:#9bb0cb,color:#263c59,stroke-width:1px;
-    classDef result fill:#def7f3,stroke:#70bdb2,color:#14534f,stroke-width:1px;
-    class A entry;
-    class B,C,D,E,F process;
-    class G result;
-```
+<p align="center">
+  <a href="./docs/ai-assisted-robotics-platform.md"><img src="https://raw.githubusercontent.com/CS-Ponkoj/CS-Ponkoj/9d413116273f5f4c587a7b421af851d846f86cc6/docs/images/portfolio/rpl-architecture-compact.svg" width="720" alt="Compact architecture: Flutter web through Cloudflare Tunnel and Caddy to FastAPI, PostgreSQL, isolated Python/ROS 2 Docker grading, optional AI tutor and Instructor Studio analytics."></a>
+</p>
 
 **Feedback modes:** Traditional, TDD and TDD + AI share identical server-side test grading. Optional hints never determine grades.<br>
 **Evaluation:** Accuracy, efficiency, recovery, robustness and learner experience. Intervention evaluation remains in progress.
