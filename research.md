@@ -1,19 +1,22 @@
 # Research and Publications
 
-[Back to README](./README.md) · [Projects](./projects.md) · [Experience](./experience.md) · [Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
+**[Home](./README.md) · [Projects](./projects.md) · [Research](./research.md) · [Experience](./experience.md)** · [Website](https://ponkoj.com/) · [Résumé](https://ponkoj.com/resume) · [Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
 
 My research develops intelligent systems that support learning, automated assessment, human-centered decision-making, robotics education, multimodal analysis, and optimization.
+
+![Publication record: six peer-reviewed publications, 170+ reported citations as of July 2026, and two selected recent preprints](./docs/images/portfolio/research.svg)
+
+[Publication details and citation record on Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
 
 ## Research Evidence
 
 | Evidence | Current Record |
 |---|---|
-| Peer-reviewed papers | **6** |
-| Citations | **160+** as of July 2026 |
 | Current program | Ph.D. in Computer Science, University of Nevada, Reno |
 | Laboratory | Robotics Research Lab |
 | Research support | NSF-funded AI-assisted education research |
-| Deployed learning system | 100+ students |
+| Robotics learning experiences | Supported 100+ students in the broader project |
+| Simulation benchmark | 129 training/test runs · 13 model families · [public report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) |
 
 ## Current Research Direction
 
@@ -35,19 +38,23 @@ My work studies how attempts, pass rates, time-to-recovery, edit-run cycles, stu
 
 I build systems that combine visual evidence, OCR, associated text, and transformer-based reasoning. The current digital-forensics pipeline emphasizes modality-aware routing, frozen labels, structured outputs, reproducible experiments, and auditable score fusion.
 
-[Read the digital-forensics case study](./docs/multimodal-forensics-ai.md) · [Open the repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics)
+[Read the digital-forensics preprint](https://arxiv.org/abs/2604.08609) · [Case study](./docs/multimodal-forensics-ai.md) · [Repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics)
 
 ### Simulation-First Autonomy and Temporal Gait Modeling
 
 Recent work includes a MuJoCo/Gymnasium navigation environment with sensing, dynamic obstacles, and safety intervention, plus subject-independent temporal gait classification using CASIA-C thermal silhouettes. Simulator results require separate physical-robot validation. Gait labels are deterministic operational targets; anatomical interpretation requires independent expert annotation.
 
+**Benchmark:** 57/60 simulated goals with the best hybrid controller; 19/20 on the held-out exam and zero collisions observed in these tests. The map-enabled rule-based baseline reached 54/60. [Full report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
+
 [Autonomous robot case study](./docs/autonomous-robot-environment.md) · [Gait case study](./docs/gait-phase-classification.md)
 
 ### Physical-Robot Human–Robot Interaction
 
-Related research uses NAO and ROS with speech recognition, NLP, spoken responses, and interaction logging to collect and analyze participant interaction data. Ongoing manuscripts and experiments are separate from the published record below.
+Related research uses NAO and ROS with speech recognition, NLP, spoken responses, and interaction logging to collect and analyze participant interaction data. Ongoing manuscripts and experiments are separate from the peer-reviewed record below. [Read the HRI preprint](https://arxiv.org/abs/2403.14293).
 
 ## Selected Publications
+
+**Peer-reviewed work**
 
 ### 2025 · ASEE Annual Conference
 
@@ -97,7 +104,14 @@ Co-author · Multimodal machine learning · NLP · Computer vision
 
 [DOI](https://doi.org/10.1109/BigData52589.2021.9671955)
 
-Selected publications are shown here. The [complete record is available on Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en).
+### Recent preprints (not counted as peer-reviewed publications)
+
+| Manuscript | Research focus | Evidence |
+| :--- | :--- | :--- |
+| **Detection of Hate and Threat in Digital Forensics: A Case-Driven Multimodal Approach** (2026) | Evidence-aware routing, OCR, contextual text and vision-language models | [arXiv](https://arxiv.org/abs/2604.08609) · [Project case study](./docs/multimodal-forensics-ai.md) |
+| **Human-Robot Interaction and Perceived Irrationality: A Study of Trust Dynamics and Error Acknowledgment** (revised 2026) | Physical-robot HRI study, responses to errors and trust dynamics | [arXiv](https://arxiv.org/abs/2403.14293) |
+
+[Complete Scholar record](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0005-8963-5882).
 
 ## Research-to-System Workflow
 
@@ -110,6 +124,12 @@ flowchart LR
     E --> F["Evidence + Publication"]
     F --> G["System Improvement"]
     G --> C
+    classDef entry fill:#163a63,stroke:#6ba8f5,color:#ffffff,stroke-width:1px;
+    classDef process fill:#24354e,stroke:#8c9db8,color:#ffffff,stroke-width:1px;
+    classDef result fill:#14534f,stroke:#5eead4,color:#ffffff,stroke-width:1px;
+    class A entry;
+    class B,C,D,E,F process;
+    class G result;
 ```
 
 ## Research Interests
@@ -120,3 +140,7 @@ flowchart LR
 - Multimodal learning, computer vision, and digital forensics
 - Experiment design, behavioral telemetry, and model evaluation
 - Optimization and intelligent infrastructure
+
+---
+
+[↑ Profile home](./README.md) · [Project portfolio](./projects.md) · [Professional experience](./experience.md)
