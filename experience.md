@@ -4,7 +4,7 @@
 
 My work spans AI/ML research, intelligent learning systems, production machine learning, biomedical forecasting, geospatial intelligence, business intelligence, and data platforms.
 
-![Selected applied engineering outcomes: 426,759 referrals, 50% less calibration effort, 4M+ property records, 15% improvement in retention](./docs/images/portfolio/experience.svg)
+![Selected applied engineering outcomes: 426,759 referrals, 50% less calibration effort, 4M+ property records, 15% improvement in retention](https://raw.githubusercontent.com/CS-Ponkoj/CS-Ponkoj/cfe5925e62ade99e86521341d852558d0f9bea38/docs/images/portfolio/experience.svg)
 
 ## Experience Snapshot
 
