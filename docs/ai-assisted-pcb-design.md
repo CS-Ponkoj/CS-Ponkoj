@@ -1,13 +1,18 @@
 # AI-Assisted PCB Design
 
-[Back to Projects](../projects.md) · [Back to README](../README.md) · [Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Repository](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design)
+**[Home](../README.md) · [Projects](../projects.md) · [Research](../research.md) · [Experience](../experience.md)**
 
-| | |
-|---|---|
+[Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Repository](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design)
+
+| At a glance | Details |
+| :--- | :--- |
 | **Type** | Public generative-engineering prototype |
 | **Role** | Designer and developer |
 | **Timeline** | May 2026–Present |
-| **Status** | Live public system |
+| **Status** | Live public prototype; not a fabrication-ready board design |
+| **Validation** | Structured schema, sensor-library checks, deterministic review and unsupported-request rejection |
+
+[![Live demo](https://img.shields.io/badge/LIVE-Streamlit%20demo-0F766E?style=flat-square&logo=streamlit)](https://ai-assisted-pcb-design.streamlit.app/) [![Source](https://img.shields.io/badge/SOURCE-GitHub-2563EB?style=flat-square&logo=github)](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design)
 
 ## Problem
 
@@ -26,6 +31,12 @@ flowchart LR
     D --> F["Interactive PCB<br/>Visualization"]
     E --> G["Review Copilot<br/>Source-Grounded Checks"]
     F --> G
+    classDef entry fill:#163a63,stroke:#6ba8f5,color:#ffffff,stroke-width:1px;
+    classDef process fill:#24354e,stroke:#8c9db8,color:#ffffff,stroke-width:1px;
+    classDef result fill:#14534f,stroke:#5eead4,color:#ffffff,stroke-width:1px;
+    class A entry;
+    class B,C,D,E,F process;
+    class G result;
 ```
 
 ## What I Built
@@ -39,6 +50,12 @@ flowchart LR
 - CSV, Markdown, and JSON exports
 - Tests and explicit rejection of unsupported requests rather than fabricated hardware
 
+## Review boundaries
+
+- **Ready / Needs Review / Blocked** is based on available design-handoff checks, not a guarantee that the board has been manufactured or electrically validated.
+- Optional model extraction must pass controlled validation. If the provider fails, use the deterministic fallback rather than inventing parts or connections.
+- Fabrication, electrical simulation, routing and physical hardware validation remain separate engineering steps.
+
 ## Technology
 
 Python, Streamlit, Gemini API, Ollama, Graphviz, structured validation, pytest.
@@ -47,3 +64,7 @@ Python, Streamlit, Gemini API, Ollama, Graphviz, structured validation, pytest.
 
 - [Try the live Streamlit application](https://ai-assisted-pcb-design.streamlit.app/)
 - [Review the public source and tests](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design)
+
+---
+
+[↑ Back to project portfolio](../projects.md) · [Research record](../research.md) · [Experience](../experience.md) · [Profile home](../README.md)
