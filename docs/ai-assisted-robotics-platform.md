@@ -6,15 +6,15 @@ A classroom and research platform for robotics programming, developed through NS
 
 ## Student Workflow
 
-- Six versioned assignments: four Python navigation exercises and two ROS 2 Jazzy exercises
-- Six course topics with lessons, diagrams, exercises, and server-graded quizzes
+- Two current ROS 2 Jazzy assignments (wall stopping and open-side turning), with six earlier Python/ROS 2 assignments retained under Old assignments
+- Current ROS 2 mobile-robotics topic with pre-test, lessons, animations, interactive tools, worked answers and quiz; six earlier topics remain available
 - Browser code editor, terminal output, Results panel, progressive hints, and version-specific drafts
 - Ungraded input playground with route maps and polar VFH visualization
 - Temporary student demo that resets on refresh without saving progress
 
 ## Grading and Instructor Tools
 
-Public and server-only hidden tests determine assignment grades. Each submission runs in a resource-limited Docker container without network access. Optional AI tutoring is off by default and does not determine grades.
+Public and server-only hidden tests determine assignment grades. Traditional, TDD, and TDD + AI feedback modes are enforced by the server; the same grading rules apply across modes. Each submission runs in a resource-limited Docker container without network access. Optional AI tutoring is off by default and does not determine grades.
 
 Instructor Studio supports assignment publishing, account management, assignment-version analytics, data-health checks, and CSV/Excel research exports using participant codes rather than login IDs.
 
@@ -28,7 +28,7 @@ The live system is self-hosted. Local development uses a separate private Neon s
 
 The public repository documents the implemented platform and deployment. The broader research has supported 100+ students through robotics learning experiences; this does not establish usage of every current feature or measured learning gains. Learning-outcome and intervention claims require separate experimental evidence.
 
-This profile update reviewed public documentation and confirmed the site responds; it did not rerun classroom, grading, or deployment QA.
+Current features are documented in the public live repository. The profile summary does not constitute a new classroom, grading, or deployment QA run.
 
 ## Evidence
 
