@@ -1,6 +1,14 @@
 # Business Intelligence and Data Analytics
 
-[Back to Projects](../projects.md) · [Back to README](../README.md) · [Professional experience](../experience.md)
+**[Home](../README.md) · [Projects](../projects.md) · [Research](../research.md) · [Experience](../experience.md)**
+
+[Professional experience](../experience.md)
+
+## Selected outcomes
+
+| Healthcare referral analysis | Logistics retention |
+| :--- | :--- |
+| **426,759** referral records analyzed; **119,749 of 121,719** originally missing specialty values resolved (98.38%). | **15%** reported improvement in customer retention through analytics and operational planning. |
 
 ## Scope
 
@@ -10,6 +18,7 @@ Business-intelligence and analytics work across healthcare operations, logistics
 
 ### Tahoe Forest Health System · Mar 2026–Jul 2026
 
+- Developed traceable specialty mappings and documented ambiguous referral-data cases for repeatable data-quality workflows
 - Developed healthcare BI dashboards, operational reports, SQL datasets, and data models
 - Gathered reporting requirements, documented business logic, validated metrics, tested outputs, and supported production delivery
 - Automated ETL and data-quality workflows across cloud sources, databases, and information systems
@@ -37,12 +46,26 @@ flowchart LR
     D --> E["Dashboard /<br/>Operational Report"]
     E --> F["Stakeholder Decision"]
     F --> B
+    classDef entry fill:#163a63,stroke:#6ba8f5,color:#ffffff,stroke-width:1px;
+    classDef process fill:#24354e,stroke:#8c9db8,color:#ffffff,stroke-width:1px;
+    classDef result fill:#14534f,stroke:#5eead4,color:#ffffff,stroke-width:1px;
+    class A entry;
+    class B,C,D,E process;
+    class F result;
 ```
 
 ## Technology
 
 Python, SQL, MySQL, PostgreSQL, Microsoft Fabric, ETL, data modeling, Tableau, Power BI, regression analysis, geospatial analysis, data governance.
 
+## Evidence and limitations
+
+The healthcare result measures data completeness, not medical diagnostic accuracy. The source datasets and employer systems are proprietary; no patient-level data or employer code is shared.
+
 ## Evidence
 
 See the dated roles, responsibilities, and outcomes in [professional experience](../experience.md#business-intelligence-developer-part-time).
+
+---
+
+[↑ Back to project portfolio](../projects.md) · [Research record](../research.md) · [Experience](../experience.md) · [Profile home](../README.md)
