@@ -44,9 +44,9 @@ flowchart LR
     A["Reference / Current<br/>DataFrames"] --> B["Column Profiles<br/>Schema + Data Quality"]
     B --> C["Profile Comparison<br/>Thresholds + Severity"]
     C --> D["DataFrame Reports<br/>Overview + Details"]
-    classDef entry fill:#163a63,stroke:#6ba8f5,color:#ffffff,stroke-width:1px;
-    classDef process fill:#24354e,stroke:#8c9db8,color:#ffffff,stroke-width:1px;
-    classDef result fill:#14534f,stroke:#5eead4,color:#ffffff,stroke-width:1px;
+    classDef entry fill:#dceaff,stroke:#80a7de,color:#173b66,stroke-width:1px;
+    classDef process fill:#f1f6fc,stroke:#9bb0cb,color:#263c59,stroke-width:1px;
+    classDef result fill:#def7f3,stroke:#70bdb2,color:#14534f,stroke-width:1px;
     class A entry;
     class B,C process;
     class D result;
