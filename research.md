@@ -111,7 +111,7 @@ Co-author · Multimodal machine learning · NLP · Computer vision
 | **Detection of Hate and Threat in Digital Forensics: A Case-Driven Multimodal Approach** (2026) | Evidence-aware routing, OCR, contextual text and vision-language models | [arXiv](https://arxiv.org/abs/2604.08609) · [Project case study](./docs/multimodal-forensics-ai.md) |
 | **Human-Robot Interaction and Perceived Irrationality: A Study of Trust Dynamics and Error Acknowledgment** (revised 2026) | Physical-robot HRI study, responses to errors and trust dynamics | [arXiv](https://arxiv.org/abs/2403.14293) |
 
-[Complete Scholar record](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0005-8963-5882).
+[Complete Scholar record](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en).
 
 ## Research-to-System Workflow
 
