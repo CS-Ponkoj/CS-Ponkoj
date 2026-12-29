@@ -1,13 +1,17 @@
 # Biomedical Pump Prediction and Control Optimization
 
-[Back to Projects](../projects.md) · [Back to README](../README.md) · [Professional experience](../experience.md#ai-software-engineer-intern)
+**[Home](../README.md) · [Projects](../projects.md) · [Research](../research.md) · [Experience](../experience.md)**
 
-| | |
-|---|---|
+[Professional experience](../experience.md#ai-software-engineer-intern)
+
+| At a glance | Details |
+| :--- | :--- |
 | **Context** | AI software engineering internship, Consynsys Technologies |
 | **Role** | AI Software Engineer Intern |
 | **Timeline** | Jan 2024–May 2024 |
 | **Status** | Professional project; implementation details summarized without proprietary source |
+
+> **Approximately 50% reduction in manual calibration effort.** Engineering project outcome; not a clinical performance claim.
 
 ## Problem
 
@@ -23,6 +27,12 @@ flowchart LR
     D --> E["Control + Calibration<br/>Recommendation"]
     E --> F["Real-Time Monitoring<br/>+ Benchmarking"]
     F --> B
+    classDef entry fill:#163a63,stroke:#6ba8f5,color:#ffffff,stroke-width:1px;
+    classDef process fill:#24354e,stroke:#8c9db8,color:#ffffff,stroke-width:1px;
+    classDef result fill:#14534f,stroke:#5eead4,color:#ffffff,stroke-width:1px;
+    class A entry;
+    class B,C,D,E process;
+    class F result;
 ```
 
 ## What I Built
@@ -36,7 +46,11 @@ flowchart LR
 
 ## Outcome
 
-The optimized control workflow reduced manual calibration effort by approximately **50%**. This figure refers to the engineering calibration process measured during the internship project, not a clinical outcome.
+The calibration-effort improvement above refers to the engineering calibration process measured during the internship project, not a clinical outcome.
+
+## Verification scope
+
+Forecasting, optimization, monitoring and benchmarking were implemented during the internship. The outcome refers to reduced manual engineering effort, and does not establish clinical effectiveness or patient outcomes.
 
 ## Technology
 
@@ -45,3 +59,7 @@ Python, time-series forecasting, genetic algorithms, sensor/test data, real-time
 ## Evidence and Confidentiality
 
 The project source and data are proprietary. The accomplishment and measurement context are documented in the [professional experience record](../experience.md#ai-software-engineer-intern).
+
+---
+
+[↑ Back to project portfolio](../projects.md) · [Research record](../research.md) · [Experience](../experience.md) · [Profile home](../README.md)
