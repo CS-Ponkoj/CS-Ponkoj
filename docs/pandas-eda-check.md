@@ -1,12 +1,16 @@
 # pandas-eda-check
 
-[Back to Projects](../projects.md) · [Back to README](../README.md) · [PyPI](https://pypi.org/project/pandas-eda-check/) · [Repository](https://github.com/CS-Ponkoj/pandas_eda_check)
+**[Home](../README.md) · [Projects](../projects.md) · [Research](../research.md) · [Experience](../experience.md)**
 
-| | |
-|---|---|
+[PyPI](https://pypi.org/project/pandas-eda-check/) · [Repository](https://github.com/CS-Ponkoj/pandas_eda_check)
+
+| At a glance | Details |
+| :--- | :--- |
 | **Type** | Public open-source Python package |
 | **Distribution** | PyPI |
 | **Status** | Tested and installable |
+
+[![PyPI](https://img.shields.io/badge/INSTALL-PyPI-0F766E?style=flat-square&logo=pypi)](https://pypi.org/project/pandas-eda-check/) [![Source](https://img.shields.io/badge/SOURCE-GitHub-2563EB?style=flat-square&logo=github)](https://github.com/CS-Ponkoj/pandas_eda_check)
 
 ## Problem
 
@@ -21,11 +25,34 @@ pip install pandas-eda-check
 ```
 
 ```python
+import pandas as pd
 from pandas_eda_check import check, compare
+
+reference_df = pd.DataFrame({"age": [20, 25, 30], "status": ["active", "active", "pending"]})
+current_df = pd.DataFrame({"age": [20, None, 40], "status": ["active", "pending", "pending"]})
 
 quality_report = check(current_df, display=False)
 change_report = compare(reference_df, current_df, display=False)
+print(quality_report)
+print(change_report["overview"])
 ```
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["Reference / Current<br/>DataFrames"] --> B["Column Profiles<br/>Schema + Data Quality"]
+    B --> C["Profile Comparison<br/>Thresholds + Severity"]
+    C --> D["DataFrame Reports<br/>Overview + Details"]
+    classDef entry fill:#163a63,stroke:#6ba8f5,color:#ffffff,stroke-width:1px;
+    classDef process fill:#24354e,stroke:#8c9db8,color:#ffffff,stroke-width:1px;
+    classDef result fill:#14534f,stroke:#5eead4,color:#ffffff,stroke-width:1px;
+    class A entry;
+    class B,C process;
+    class D result;
+```
+
+The comparison is by column profile, not individual row or cell. No join key or equal shape is required. The example above uses synthetic data.
 
 ## What I Built
 
@@ -45,3 +72,7 @@ Python 3.9+, pandas, pytest, PyPI packaging, GitHub Actions.
 
 - [Install from PyPI](https://pypi.org/project/pandas-eda-check/)
 - [Review source, tests, and documentation](https://github.com/CS-Ponkoj/pandas_eda_check)
+
+---
+
+[↑ Back to project portfolio](../projects.md) · [Research record](../research.md) · [Experience](../experience.md) · [Profile home](../README.md)
