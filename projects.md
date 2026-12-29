@@ -1,21 +1,31 @@
 # Project Portfolio
 
-[Back to README](./README.md) · [Research](./research.md) · [Experience](./experience.md) · [Live portfolio](https://ponkoj.com/)
+**[Home](./README.md) · [Projects](./projects.md) · [Research](./research.md) · [Experience](./experience.md)** · [Website](https://ponkoj.com/) · [Résumé](https://ponkoj.com/resume)
 
-Selected research, open-source, and production projects are organized by evidence: public code, live demonstrations, publications, measurable outcomes, or professional experience.
+Explore research systems, public code, practical applications, and production engineering. Each case study explains the problem, design, implementation, evaluation, and evidence.
+
+## Project gallery
+
+| [Robotics Programming Lab](./docs/ai-assisted-robotics-platform.md) | [Autonomous Robot Environment](./docs/autonomous-robot-environment.md) |
+| :---: | :---: |
+| [![Student workspace](https://raw.githubusercontent.com/CS-Ponkoj/Robotics-Programming-Lab-Live/main/docs/images/readme/workspace.png)](./docs/ai-assisted-robotics-platform.md) | [![Simulated robot navigation](./docs/images/autonomous-robot-environment/corridor.png)](./docs/autonomous-robot-environment.md) |
+| Live student demo · test-based grading · AI feedback | Public simulator · reproducible learning benchmark |
 
 ## Featured Systems
 
-| Dates | System | Scope | Evidence |
-|---|---|---|---|
-| Aug 2022–Present | **Robotics Programming Lab** | Two current ROS 2 assignments plus six earlier exercises, test-based grading, quizzes, Instructor Studio, and research exports | [Live app](https://rpl.ponkoj.com/app) · [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
-| Ongoing | **Autonomous Robot Environment** | MuJoCo/Gymnasium navigation, sensing, dynamic obstacles, safety intervention, 129 training and test runs | [Case study](./docs/autonomous-robot-environment.md) · [Benchmark report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
-| Ongoing research | **Gait Phase Classification** | Temporal models, subject-independent splits, provisional labels, annotation QA | [Case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification) |
-| May 2026–Present | **AI-Assisted PCB Design** | Natural-language requirements, validated hardware artifacts, interactive review | [Case study](./docs/ai-assisted-pcb-design.md) · [Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Repository](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design) |
-| Nov 2025–Dec 2025 | **Hate and Threat Detection in Digital Forensics** | OCR, OpenCLIP, DeBERTa, evidence routing, auditable score fusion | [Case study](./docs/multimodal-forensics-ai.md) · [Repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics) |
-| Jun 2021–Aug 2022 | **Property Valuation and Geospatial Risk** | CatBoost, ResNet152V2, PostGIS, AWS, multimillion-record pipelines | [Case study](./docs/production-ml-real-estate.md) · [Experience](./experience.md#machine-learning-engineer--data-team-lead) |
-| Jan 2024–May 2024 | **Biomedical Pump Prediction and Control** | Time-series forecasting, genetic algorithms, monitoring, cloud pipelines | [Case study](./docs/biomedical-ml.md) · [Experience](./experience.md#ai-software-engineer-intern) |
-| Public package | **pandas-eda-check** | Data-quality assessment and dataset profile comparison | [Case study](./docs/pandas-eda-check.md) · [PyPI](https://pypi.org/project/pandas-eda-check/) · [Repository](https://github.com/CS-Ponkoj/pandas_eda_check) |
+| Timeline / status | Project | Explore |
+| :--- | :--- | :--- |
+| Aug 2022–Present · Live | Robotics Programming Lab | [Case study](./docs/ai-assisted-robotics-platform.md) |
+| Ongoing · Simulation | Autonomous Robot Environment | [Case study](./docs/autonomous-robot-environment.md) |
+| Ongoing research | Thermal GaitPhaseNet | [Case study](./docs/gait-phase-classification.md) |
+| May 2026–Present · Prototype | AI-Assisted PCB Design | [Case study](./docs/ai-assisted-pcb-design.md) |
+| Nov–Dec 2025 · Research pipeline | Hate and Threat Detection in Digital Forensics | [Case study](./docs/multimodal-forensics-ai.md) |
+| Jun 2021–Aug 2022 · Production | Property Valuation and Geospatial Risk | [Case study](./docs/production-ml-real-estate.md) |
+| Jan–May 2024 · Professional | Biomedical Pump Prediction and Control | [Case study](./docs/biomedical-ml.md) |
+| Public package | pandas-eda-check | [Case study](./docs/pandas-eda-check.md) |
+| Public app | Lumen TV Launcher | [Project details](#lumen-tv-launcher) |
+| Ongoing · Landing page | Pitchfeed | [Project details](#pitchfeed) |
+| Professional work | Business Intelligence and Data Analytics | [Case study](./docs/business-intelligence-data-analytics.md) |
 
 ## Research System
 
@@ -25,11 +35,11 @@ An NSF-funded research platform combining browser-based robotics programming, au
 
 - **Built:** unit tests, hidden checks, real-time failure analysis, telemetry, simulation, and tutoring workflows
 - **Measures:** pass rates, attempts, time-to-recovery, edit-run cycles, accuracy, robustness, and learner experience
-- **Scale:** deployed learning components supporting 100+ students
+- **Scale:** robotics learning experiences for 100+ students across the broader NSF-funded project
 - **Status:** active development and experimental evaluation in progress
 - **Tech:** Python, FastAPI, Flutter, PostgreSQL, Docker, ROS 2 Jazzy, Cloudflare Tunnel, Caddy, optional OpenAI tutoring
 
-[Read the case study](./docs/ai-assisted-robotics-platform.md)
+[Try the student demo](https://rpl.ponkoj.com/app) · [Live source](https://github.com/CS-Ponkoj/Robotics-Programming-Lab-Live) · [Read the case study](./docs/ai-assisted-robotics-platform.md)
 
 ## Robotics Simulation and Temporal Vision
 
@@ -43,14 +53,16 @@ A simulation-first MuJoCo office environment for differential-drive navigation r
 - **Status:** local simulator; physical-robot transfer and general autonomy performance remain unvalidated
 - **Tech:** Python, MuJoCo, Gymnasium, NumPy, Numba, Pygame, pytest
 
-[Read the case study](./docs/autonomous-robot-environment.md) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment)
+[![Benchmark comparing 57/60 hybrid goals and 54/60 map-enabled baseline goals; 19/20 held-out hybrid goals, zero observed hybrid collisions](./docs/images/portfolio/navigation-benchmark.svg)](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
+
+[Read the case study](./docs/autonomous-robot-environment.md) · [Full report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment)
 
 ### Gait Phase Classification
 
 A temporal gait research pipeline using CASIA-C thermal silhouettes and four provisional operational states, P0–P3.
 
 - Organizes dataset provenance, annotation QA, subject-independent folds, and held-out safeguards
-- Compares temporal models and baselines through reproducible subject-level evaluation
+- Compares EfficientNet-based temporal models, attention, and baselines through reproducible subject-level evaluation, including repeated-frame and shuffled-context controls
 - **Status:** deterministic labels remain provisional; model agreement with these targets does not establish anatomical gait-phase accuracy
 - **Tech:** Python, PyTorch, temporal modeling, attention, CASIA silhouettes, data QA
 
@@ -82,7 +94,7 @@ A case-driven forensic pipeline that analyzes embedded text, associated messages
 - Combines modality scores in an explicit fusion stage
 - **Tech:** Python, OpenCLIP, Hugging Face Transformers, DeBERTa, OCR, pandas, pytest
 
-[Open the repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics) · [Read the case study](./docs/multimodal-forensics-ai.md)
+[Read the 2026 preprint](https://arxiv.org/abs/2604.08609) · [Open the repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics) · [Read the case study](./docs/multimodal-forensics-ai.md)
 
 ## Production ML and Geospatial Intelligence
 
@@ -132,6 +144,8 @@ A web project at [sm.ponkoj.com](https://sm.ponkoj.com/) whose public landing me
 
 An ad-free Android/Google TV home screen with a winter scene, animated weather and lighting, favourites, recent apps, app management, and remote-friendly settings.
 
+[![Lumen TV Launcher home screen](https://raw.githubusercontent.com/CS-Ponkoj/lumen-tv-launcher/main/docs/home-day.jpg)](https://github.com/CS-Ponkoj/lumen-tv-launcher)
+
 - Optional weather and local-network background-photo upload
 - Home-button integration through an optional accessibility service
 - Source build and install instructions, with a documented TCL Google TV test device and Android TV emulator
@@ -160,8 +174,12 @@ pip install pandas-eda-check
 
 Analytics work across healthcare, logistics, and product strategy:
 
-- Healthcare dashboards, SQL datasets, data models, repeatable ETL workflows, and Microsoft Fabric integration
+- Healthcare dashboards, SQL datasets, data models, repeatable ETL workflows, and Microsoft Fabric integration; resolved 119,749 of 121,719 originally missing specialty values in a 426,759-referral dataset
 - Regression and supply-demand analysis that contributed to a 15% improvement in customer retention
 - Tableau and Power BI dashboards for operational planning, campaigns, product decisions, and stakeholder reporting
 
 [Read the BI case study](./docs/business-intelligence-data-analytics.md) · [View professional experience](./experience.md)
+
+---
+
+[↑ Back to profile](./README.md) · [Research & publications](./research.md) · [Professional experience](./experience.md)
