@@ -45,7 +45,9 @@ Camera view of a cat near the goal marker, with navigation telemetry and lidar v
 
 ## Status and Evaluation
 
-The project supports local navigation experiments and controller development. A safety layer is an implemented mechanism, not a guarantee of collision-free operation. Simulation results do not establish physical-robot performance or observation-only autonomous navigation.
+The project supports local navigation experiments and controller development. The public benchmark records 129 training and test runs across 13 model families. The best hybrid controller reached 57 of 60 goals with zero collisions in these simulated tests (19 of 20 on the held-out exam), compared with 54 of 60 for the map-enabled rule-based baseline.
+
+A safety layer is an implemented mechanism, not a guarantee of collision-free operation. Simulation results do not establish physical-robot performance or observation-only autonomous navigation.
 
 ## Technology
 
@@ -53,5 +55,6 @@ Python, MuJoCo, Gymnasium, NumPy, Numba, Pygame, pytest.
 
 ## Evidence
 
+- [Training and evaluation report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
 - [Source repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment)
 - [Portfolio case study](https://ponkoj.com/case-studies/autonomous-robot-environment)
