@@ -22,7 +22,7 @@ Open to **AI/ML research, research engineering, applied scientist, and machine l
 
 **Jump to:** [Featured work](#featured-work) · [Experience](#selected-experience) · [Publications](#selected-publications) · [Technical expertise](#technical-expertise)
 
-![Impact at a glance: 6 peer-reviewed papers, 170+ citations reported July 2026, 100+ students supported, 129 training and test runs across 13 model families, 57/60 simulated goals, 8M+ property images, 4M+ property records and 98.38% of originally missing healthcare specialty values resolved](./docs/images/portfolio/impact.svg)
+![Impact at a glance: 6 peer-reviewed papers, 170+ citations reported July 2026, 100+ students supported, 129 training and test runs across 13 model families, 57/60 simulated goals, 8M+ property images, 4M+ property records and 98.38% of originally missing healthcare specialty values resolved](https://raw.githubusercontent.com/CS-Ponkoj/CS-Ponkoj/8f29f5a8b596fde500b515e0f47e4aad6be1589c/docs/images/portfolio/impact.svg)
 
 <sub>Citations reported as of July 2026. Navigation is simulation evidence; the healthcare result measures data completeness.</sub>
 
