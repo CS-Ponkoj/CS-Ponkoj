@@ -8,8 +8,8 @@ Selected research, open-source, and production projects are organized by evidenc
 
 | Dates | System | Scope | Evidence |
 |---|---|---|---|
-| Aug 2022–Present | **Robotics Programming Lab** | Six versioned Python/ROS 2 assignments, test-based grading, quizzes, Instructor Studio, and research exports | [Live app](https://rpl.ponkoj.com/app) · [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
-| Ongoing | **Autonomous Robot Environment** | MuJoCo navigation simulation, sensing, dynamic obstacles, safety intervention, Gymnasium | [Case study](./docs/autonomous-robot-environment.md) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
+| Aug 2022–Present | **Robotics Programming Lab** | Two current ROS 2 assignments plus six earlier exercises, test-based grading, quizzes, Instructor Studio, and research exports | [Live app](https://rpl.ponkoj.com/app) · [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
+| Ongoing | **Autonomous Robot Environment** | MuJoCo/Gymnasium navigation, sensing, dynamic obstacles, safety intervention, 129 training and test runs | [Case study](./docs/autonomous-robot-environment.md) · [Benchmark report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
 | Ongoing research | **Gait Phase Classification** | Temporal models, subject-independent splits, provisional labels, annotation QA | [Case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification) |
 | May 2026–Present | **AI-Assisted PCB Design** | Natural-language requirements, validated hardware artifacts, interactive review | [Case study](./docs/ai-assisted-pcb-design.md) · [Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Repository](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design) |
 | Nov 2025–Dec 2025 | **Hate and Threat Detection in Digital Forensics** | OCR, OpenCLIP, DeBERTa, evidence routing, auditable score fusion | [Case study](./docs/multimodal-forensics-ai.md) · [Repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics) |
@@ -38,6 +38,7 @@ An NSF-funded research platform combining browser-based robotics programming, au
 A simulation-first MuJoCo office environment for differential-drive navigation research, with lidar, camera sensing, wheel encoders, dynamic cat obstacles, safety intervention, and a Gymnasium interface.
 
 - Supports manual control and baseline navigation for repeatable experiments
+- Public benchmark: 129 logged training and test runs, 13 model families; best hybrid reached 57/60 simulated goals with zero collisions in those tests
 - Exposes observations and navigation metrics for controllers and learning agents
 - **Status:** local simulator; physical-robot transfer and general autonomy performance remain unvalidated
 - **Tech:** Python, MuJoCo, Gymnasium, NumPy, Numba, Pygame, pytest
