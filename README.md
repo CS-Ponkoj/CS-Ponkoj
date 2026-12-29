@@ -2,159 +2,92 @@
 
 # Ponkoj Chandra Shill
 
-**AI/ML Researcher · Research Engineer · Ph.D. Candidate in Computer Science**
+**AI/ML Researcher · Research Engineer · Ph.D. Candidate, Computer Science | University of Nevada, Reno**
 
-I develop intelligent learning and production AI systems that combine automated evaluation, behavioral telemetry, robotics simulation, multimodal evidence, and guardrailed LLM feedback. My recent work includes Robotics Programming Lab, a MuJoCo navigation environment, and temporal gait-phase research.
+I build and evaluate AI systems that connect research with working software: robot learning and simulation, multimodal perception, LLM-assisted feedback, and production machine learning. My focus is reproducible experiments, reliable system behavior, and measurable outcomes.
 
-Available for **AI/ML research, applied scientist, and machine learning engineering roles beginning January 2027**.
-
-🌐 **Website:** [ponkoj.com](https://ponkoj.com/)
+**Open to research engineering, applied science, and machine learning engineering opportunities.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://ponkoj.com/)
 [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-0f766e?style=flat-square&logo=readthedocs&logoColor=white)](https://ponkoj.com/resume)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ponkoj%20Shill-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ponkoj)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
 [![Email](https://img.shields.io/badge/Email-csponkoj%40gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:csponkoj@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-Research-84B819?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8963-5882)
 
-## Evidence at a Glance
+[Projects](./projects.md) · [Research & publications](./research.md) · [Experience](./experience.md) · [Portfolio](https://ponkoj.com/)
 
-| Area | Evidence | Context |
-| :--- | :--- | :--- |
-| Research | **6 peer-reviewed papers** | Published research contributions |
-| Research | **170+ citations** | Citation count as of July 2026 |
-| Research | **NSF-funded work** | AI-assisted robotics education research |
-| Education | **100+ students** | Supported through AI-assisted robotics learning experiences |
-| Biomedical ML | **50% less calibration effort** | Biomedical pump calibration optimization |
-| Business analytics | **15% improvement in retention** | Customer retention at Truck Lagbe |
-| Computer vision | **8M+ images processed** | Property-image processing at Softwrd Ltd |
-| Production data | **4M+ property records analyzed** | Property valuation and geospatial analytics at Softwrd Ltd |
-| Geospatial analytics | **100+ risk zones evaluated** | Property-location risk analysis at Softwrd Ltd |
+## Impact at a glance
 
-*Citation count current as of July 2026.*
+| Robotics education | Robotics simulation | Production ML |
+| :---: | :---: | :---: |
+| **100+ students** | **129 runs** | **8M+ images** |
+| NSF-funded learning tools | Training and test runs across 13 model families | Cloud image-processing pipeline |
+| [Research platform](./docs/ai-assisted-robotics-platform.md) | [Benchmark report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) | [Production case study](./docs/production-ml-real-estate.md) |
 
-## What I Build
+## Featured systems
 
-```mermaid
-flowchart TB
-    A["Applied AI Systems I Build"]
+| [Robotics Programming Lab](https://github.com/CS-Ponkoj/Robotics-Programming-Lab-Live) | [Autonomous Robot Environment](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
+| :--- | :--- |
+| [![Browser-based student workspace with code and test results](https://raw.githubusercontent.com/CS-Ponkoj/Robotics-Programming-Lab-Live/main/docs/images/readme/workspace.png)](https://rpl.ponkoj.com/app) | [![MuJoCo mobile robot navigating a simulated office corridor](./docs/images/autonomous-robot-environment/corridor.png)](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
+| **Live NSF-funded research platform.** Browser-based Python and ROS 2 programming, isolated server-side test grading, optional guardrailed AI tutoring, and instructor analytics. Two current ROS 2 exercises plus six earlier assignments. | **Simulation and robot learning.** MuJoCo/Gymnasium, lidar, camera observations, dynamic obstacles, rule-based navigation, imitation learning and reinforcement learning. |
+| [Try the student demo](https://rpl.ponkoj.com/app) · [Source](https://github.com/CS-Ponkoj/Robotics-Programming-Lab-Live) · [Case study](./docs/ai-assisted-robotics-platform.md) | [Source](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) · [Results](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) · [Case study](./docs/autonomous-robot-environment.md) |
 
-    A --> B["LLM Learning Systems<br/>RAG tutoring, AI feedback, code support"]
-    A --> C["Robotics Learning Platforms<br/>ROS2, Gazebo, simulation, unit testing"]
-    A --> D["Multimodal AI Pipelines<br/>Image, OCR, text context, score fusion"]
-    A --> E["Production ML and Data Systems<br/>AWS/GCP, ETL pipelines, PostGIS analytics"]
-```
+### Selected research results
 
-## Featured Work
+- **Autonomous navigation:** the best hybrid controller reached **57/60 simulated goals**, with zero collisions in these tests and **19/20** goals on the held-out exam. The map-enabled rule-based baseline reached 54/60. These results are simulation evidence, not physical-robot validation. [Full benchmark](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
+- **Robotics learning:** supported learning experiences for 100+ students through the broader NSF-funded project. The current platform records attempts and test outcomes; the intervention evaluation is ongoing. [IEEE FIE paper](https://doi.org/10.1109/FIE61694.2024.10893417)
+- **Multimodal forensics:** evaluated image, OCR, and associated-text evidence with source-aware routing and auditable score fusion. [arXiv preprint](https://arxiv.org/abs/2604.08609)
 
-| System | What I Built | Evidence |
-|---|---|---|
-| **Robotics Programming Lab** | Six versioned Python/ROS 2 assignments, server-side grading, quizzes, an input playground, Instructor Studio, and optional AI tutoring | [Live app](https://rpl.ponkoj.com/app) · [Case study](./docs/ai-assisted-robotics-platform.md) · [IEEE paper](https://doi.org/10.1109/FIE61694.2024.10893417) |
-| **Autonomous Robot Environment** | MuJoCo office simulation, lidar/camera observations, dynamic obstacles, safety intervention, and a Gymnasium interface | [Case study](./docs/autonomous-robot-environment.md) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) |
-| **Gait Phase Classification** | Temporal modeling, subject-independent evaluation, provisional-label QA, and reproducible experiments | [Case study](./docs/gait-phase-classification.md) · [Repository](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification) |
-| **AI-Assisted PCB Design** | Natural-language requirements transformed into validated BOM, pin map, netlist, power budget, and interactive design review | [Case study](./docs/ai-assisted-pcb-design.md) · [Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Repository](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design) |
-| **Multimodal Digital Forensics** | OCR, OpenCLIP, DeBERTa, modality-aware routing, and auditable score fusion | [Case study](./docs/multimodal-forensics-ai.md) · [Repository](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics) |
-| **Property Valuation and Geospatial Risk** | CatBoost valuation, ResNet152V2 classification, PostGIS analytics, and AWS ETL pipelines | [Case study](./docs/production-ml-real-estate.md) · [Experience](./experience.md#machine-learning-engineer--data-team-lead) |
-| **pandas-eda-check** | Reusable data-quality reports and dataset profile comparison for schema, quality, numeric, datetime, and categorical changes | [Case study](./docs/pandas-eda-check.md) · [PyPI](https://pypi.org/project/pandas-eda-check/) · [Repository](https://github.com/CS-Ponkoj/pandas_eda_check) |
+## More research and engineering
 
-## More Projects and Public Repositories
+| Project | Focus & evidence |
+| :--- | :--- |
+| **[Thermal GaitPhaseNet](https://github.com/CS-Ponkoj/TGPN-Gait-Phase-Classification)** | PyTorch temporal models, thermal silhouettes, subject-independent evaluation, temporal ablations and leakage safeguards. Operational labels are provisional; anatomical validation is ongoing. [Case study](./docs/gait-phase-classification.md) |
+| **[Multimodal Digital Forensics](https://github.com/CS-Ponkoj/Hate-and-Threat-Detection-in-Forensics)** | OpenCLIP, DeBERTa and OCR pipeline with modality-aware routing, structured outputs and reproducible experiments. [Preprint](https://arxiv.org/abs/2604.08609) · [Case study](./docs/multimodal-forensics-ai.md) |
+| **[AI-Assisted PCB Design](https://github.com/CS-Ponkoj/AI-Assisted-PCB-Design)** | LLM-assisted requirement extraction, deterministic validation, structured PCB handoffs and interactive review. Prototype; not a fabrication-ready board design. [Live demo](https://ai-assisted-pcb-design.streamlit.app/) · [Case study](./docs/ai-assisted-pcb-design.md) |
+| **[pandas-eda-check](https://github.com/CS-Ponkoj/pandas_eda_check)** | Python package for repeatable data-quality assessment and dataset profile comparisons. [PyPI](https://pypi.org/project/pandas-eda-check/) · [Case study](./docs/pandas-eda-check.md) |
+| **[Lumen TV Launcher](https://github.com/CS-Ponkoj/lumen-tv-launcher)** | Ad-free Android/Google TV launcher with animated environments, app management and privacy-conscious design. [Releases](https://github.com/CS-Ponkoj/lumen-tv-launcher/releases) |
+| **[Pitchfeed](https://sm.ponkoj.com/)** | Web project connecting early-stage founder and accredited angel investor audiences; public landing page. |
 
-| Project | Focus | Explore |
-| :--- | :--- | :--- |
-| **Lumen TV Launcher** | Ad-free Android/Google TV home screen with animated scenes, favourites, app management, and optional weather | [Repository](https://github.com/CS-Ponkoj/lumen-tv-launcher) · [Releases](https://github.com/CS-Ponkoj/lumen-tv-launcher/releases) |
-| **Pitchfeed** | A web project whose public landing page introduces a meeting place for early-stage founders and accredited angel investors | [Visit site](https://sm.ponkoj.com/) |
+[Explore the full project portfolio →](./projects.md)
 
-## Evidence-Backed Capabilities
+## Engineering experience
 
-| Capability | Selected Evidence |
-|---|---|
-| **Intelligent Learning Systems** | Automated tests, hidden checks, learning telemetry, simulation, and LLM tutoring in an NSF-funded research platform |
-| **Generative AI and Engineering Automation** | Gemini/Ollama requirement extraction, deterministic validation, structured hardware artifacts, and review workflows |
-| **Multimodal AI and Digital Forensics** | OCR, vision-language models, transformer text analysis, evidence routing, and score fusion |
-| **Predictive and Geospatial Intelligence** | CatBoost, PostgreSQL/PostGIS, AWS processing, and multimillion-record property workflows |
-| **Computer Vision and Robotics** | ResNet152V2, ROS2, Gazebo, embedded systems, simulation, and human-robot interaction |
-| **Open-Source Data and ML Tooling** | Published PyPI package with tests and CI for data-quality assessment and profile comparison |
+| Organization & role | Selected work |
+| :--- | :--- |
+| **University of Nevada, Reno** · Graduate Research Assistant | NSF-funded robotics programming and assessment, full-stack development, test-based grading, LLM feedback, and HRI research. |
+| **Tahoe Forest Health System** · BI Developer | Analyzed 426,759 referral records and resolved 119,749 of 121,719 missing specialty values (98.38%) for analytics through SQL/data-quality workflows. |
+| **Consynsys Technologies** · AI Software Engineer Intern | Biomedical pump time-series forecasting and genetic-algorithm calibration, reducing manual calibration effort by approximately 50%. |
+| **Softwrd Ltd** · ML Engineer / Data Team Lead | CatBoost valuation, ResNet image features, AWS processing of 8M+ images, and geospatial analysis of 4M+ property records. |
 
-## Robotics Programming Lab
+[Complete experience](./experience.md) · [Full résumé](https://ponkoj.com/resume)
 
-```mermaid
-flowchart LR
-    A["Student / Instructor<br/>Flutter web"] --> B["Cloudflare Tunnel + Caddy"]
-    B --> C["FastAPI"]
-    C --> D["PostgreSQL<br/>Assignments + Attempts"]
-    C --> E["Isolated Docker Runs<br/>Python / ROS 2 Jazzy"]
-    C --> F["Optional AI Tutoring<br/>Grades remain test-based"]
-    C --> G["Instructor Studio<br/>Analytics + Research Exports"]
-```
+## Research & publications
 
-**Built:** six versioned assignments, server-side Python/ROS 2 grading, topic quizzes, an input playground, Instructor Studio, and research exports<br>
-**Measures:** accuracy, efficiency, recovery, robustness, and learner experience<br>
-**Status:** [live classroom and research platform](https://rpl.ponkoj.com/app); learning-outcome evaluation remains in progress
+**6 peer-reviewed publications** in robotics education, multimodal ML and optimization. [Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en) · [Full research record](./research.md)
 
-## Selected Experience
+**Selected peer-reviewed work**
+- *WIP: A Unit Testing Framework for Self-Guided Personalized Online Robotics Learning* · First author, IEEE FIE 2024. [DOI](https://doi.org/10.1109/FIE61694.2024.10893417)
+- *FORE: A Student-Centered Framework for Accessible Robotics Education through Simulation and Interactive Learning* · Co-author, ASEE 2025. [Paper](https://peer.asee.org/56585)
+- *Multi-modal Hate Speech Detection Using Machine Learning* — Co-author, IEEE Big Data 2021. [DOI](https://doi.org/10.1109/BigData52589.2021.9671955)
 
-- **Graduate Research Assistant, University of Nevada, Reno** · Aug 2022–Present<br>
-  Developing Robotics Programming Lab with FastAPI, Flutter, PostgreSQL, automated grading, learning telemetry, and optional AI tutoring; contributing to robotics education and physical-robot HRI research.
-- **Business Intelligence Developer, Tahoe Forest Health System** · Mar 2026–Jul 2026<br>
-  Analyzed 426,759 referral records, resolved 98.38% of missing specialty values, and built SQL, ETL, dashboards, and Microsoft Fabric reporting workflows.
-- **AI Software Engineer Intern, Consynsys Technologies** · Jan 2024–May 2024<br>
-  Developed biomedical time-series forecasting, optimization, predictive maintenance, and cloud AI workflows.
-- **Machine Learning Engineer / Data Team Lead, Softwrd Ltd** · Jun 2021–Aug 2022<br>
-  Led multimodal property valuation, computer vision, geospatial intelligence, and large-scale cloud data processing.
+**Recent preprints**
+- *Detection of Hate and Threat in Digital Forensics: A Case-Driven Multimodal Approach* · 2026. [arXiv](https://arxiv.org/abs/2604.08609)
+- *Human-Robot Interaction and Perceived Irrationality: A Study of Trust Dynamics and Error Acknowledgment* · revised 2026. [arXiv](https://arxiv.org/abs/2403.14293)
 
-[View complete experience](./experience.md) · [View full résumé](https://ponkoj.com/resume)
+## Technical toolkit
 
-## Selected Publications
+| Area | Technologies and methods |
+| :--- | :--- |
+| **AI / ML** | Python · PyTorch · scikit-learn · CatBoost · OpenCLIP · Transformers · model evaluation |
+| **Robotics** | ROS 2 · Gazebo · MuJoCo · Gymnasium · PPO · imitation learning · sensor-based navigation |
+| **Software systems** | FastAPI · Flask · Flutter/Dart · Docker · REST APIs · PostgreSQL · Git · Linux |
+| **Cloud & data** | AWS · GCP · SQL · PostGIS · pandas · ETL · Microsoft Fabric |
+| **Engineering practice** | Automated testing · experiment design · reproducibility · data quality · technical documentation |
 
-1. **FORE: A Student-Centered Framework for Accessible Robotics Education through Simulation and Interactive Learning**: Co-author, ASEE 2025. [Paper](https://peer.asee.org/56585)
-2. **WIP: A Unit Testing Framework for Self-Guided Personalized Online Robotics Learning**: First author, IEEE FIE 2024. [DOI](https://doi.org/10.1109/FIE61694.2024.10893417)
-3. **Undergraduate Robotics Education with General Instructors Using a Student-Centered Personalized Learning Framework**: Co-author, ASEE 2024. [Paper](https://peer.asee.org/47002)
-4. **A Schedule of Duties in the Cloud Space Using a Modified Salp Swarm Algorithm**: Co-author, IFIP IoT 2023. [DOI](https://doi.org/10.1007/978-3-031-45878-1_5)
-5. **Multi-modal Hate Speech Detection Using Machine Learning**: Co-author, IEEE Big Data 2021. [DOI](https://doi.org/10.1109/BigData52589.2021.9671955)
+## Connect
 
-[View research and publication details](./research.md) · [View complete Google Scholar profile](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
+I welcome conversations about building reliable ML systems, evaluating AI, robotics research, and applied science.
 
-## Technical Expertise
-
-### Core Specialties
-
-- **LLM and generative AI systems:** RAG, prompt engineering, guardrails, structured generation, source-grounded feedback, and model-assisted engineering workflows
-- **Multimodal AI and computer vision:** vision-language models, OCR, transformer-based text analysis, evidence routing, score fusion, and image classification
-- **Predictive ML and experimentation:** regression, time-series forecasting, optimization, feature engineering, hypothesis-driven evaluation, and statistical analysis
-- **Robotics and intelligent learning:** ROS2/Gazebo, MuJoCo/Gymnasium simulation, automated assessment, behavioral telemetry, personalized feedback, and test-driven learning workflows
-- **Production data and geospatial systems:** cloud processing, ETL, data-quality validation, PostgreSQL/PostGIS analytics, APIs, monitoring, and operational reporting
-
-### Selected Technologies
-
-**Languages and software:** `Python` · `SQL` · `C++` · `FastAPI` · `Flask` · `REST APIs` · `Streamlit` · `Flutter`
-
-**AI and modeling:** `PyTorch` · `TensorFlow` · `scikit-learn` · `Hugging Face` · `OpenCLIP` · `DeBERTa` · `CatBoost` · `Q-learning` · `PPO` · `DQN`
-
-**Cloud and data:** `AWS` · `GCP` · `PostgreSQL` · `Neon` · `PostGIS` · `MySQL` · `MongoDB` · `Microsoft Fabric`
-
-**Engineering practice:** `Experiment Design` · `Model Evaluation` · `TDD` · `Unit Testing` · `Regression Testing` · `Git` · `Linux` · `Technical Documentation`
-
-## Explore
-
-<p align="center">
-  <a href="./projects.md"><img src="https://img.shields.io/badge/PROJECTS-PORTFOLIO-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project Portfolio"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="./research.md"><img src="https://img.shields.io/badge/RESEARCH-PUBLICATIONS-7C3AED?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Research and Publications"></a>
-</p>
-
-<p align="center">
-  <a href="./experience.md"><img src="https://img.shields.io/badge/EXPERIENCE-CAREER_HISTORY-0F766E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Professional Experience"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://ponkoj.com/"><img src="https://img.shields.io/badge/WEBSITE-LIVE_PORTFOLIO-0891B2?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Live Portfolio Website"></a>
-</p>
-
-<p align="center">
-  <a href="https://ponkoj.com/resume"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-VIEW_FULL-334155?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Full Resume"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:csponkoj@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL_ME-B91C1C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Ponkoj"></a>
-</p>
-
-## Contact
-
-**Research questions deserve working systems.**
-
-[Email](mailto:csponkoj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ponkoj) · [GitHub](https://github.com/CS-Ponkoj) · [Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en)
+[Website](https://ponkoj.com/) · [LinkedIn](https://www.linkedin.com/in/ponkoj) · [Google Scholar](https://scholar.google.com/citations?user=Wfm3Z_YAAAAJ&hl=en) · [Email](mailto:csponkoj@gmail.com)
