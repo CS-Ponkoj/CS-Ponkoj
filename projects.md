@@ -53,7 +53,7 @@ A simulation-first MuJoCo office environment for differential-drive navigation r
 - **Status:** local simulator; physical-robot transfer and general autonomy performance remain unvalidated
 - **Tech:** Python, MuJoCo, Gymnasium, NumPy, Numba, Pygame, pytest
 
-[![Benchmark comparing 57/60 hybrid goals and 54/60 map-enabled baseline goals; 19/20 held-out hybrid goals, zero observed hybrid collisions](./docs/images/portfolio/navigation-benchmark.svg)](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
+[![Benchmark comparing 57/60 hybrid goals and 54/60 map-enabled baseline goals; 19/20 held-out hybrid goals, zero observed hybrid collisions](https://raw.githubusercontent.com/CS-Ponkoj/CS-Ponkoj/2a54cff7e6b72f621c685cd209bf9885e7d592d1/docs/images/portfolio/navigation-benchmark.svg)](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
 
 [Read the case study](./docs/autonomous-robot-environment.md) · [Full report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) · [Repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment)
 
