@@ -1,8 +1,18 @@
 # Autonomous Robot Environment
 
-[Back to Projects](../projects.md) · [Back to README](../README.md)
+**[Home](../README.md) · [Projects](../projects.md) · [Research](../research.md) · [Experience](../experience.md)**
 
 A simulation-first MuJoCo environment for a differential-drive robot in a furnished office.
+
+[![Repository](https://img.shields.io/badge/SOURCE-GitHub-2563EB?style=flat-square&logo=github)](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment) [![Results](https://img.shields.io/badge/EVIDENCE-129%20runs-0F766E?style=flat-square)](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
+
+| At a glance | Details |
+| :--- | :--- |
+| **Type** | Public robotics simulation and learning environment |
+| **Scope** | Sensor-based indoor navigation with dynamic obstacles |
+| **Evaluation** | 129 training and test runs across 13 model families |
+| **Status** | Simulation research; physical transfer unvalidated |
+| **Stack** | MuJoCo · Gymnasium · Python · NumPy · Numba |
 
 ## What I Built
 
@@ -11,39 +21,42 @@ A simulation-first MuJoCo environment for a differential-drive robot in a furnis
 - Manual control, baseline navigation, and a Gymnasium interface
 - Command-boundary safety intervention and navigation telemetry
 
+## System architecture
+
+```mermaid
+flowchart LR
+    A["MuJoCo Robot + World"] --> B["Lidar / Camera / Encoders"]
+    B --> C["Rule-Based or Learned Controller"]
+    C --> D["Command Safety Layer"]
+    D --> A
+    A --> E["Navigation Metrics + Seeded Test Drives"]
+    classDef entry fill:#163a63,stroke:#6ba8f5,color:#ffffff,stroke-width:1px;
+    classDef process fill:#24354e,stroke:#8c9db8,color:#ffffff,stroke-width:1px;
+    classDef result fill:#14534f,stroke:#5eead4,color:#ffffff,stroke-width:1px;
+    class A entry;
+    class B,C,D process;
+    class E result;
+```
+
 ## Simulation Screenshots
 
-### Reception area
+| Reception and telemetry | Corridor navigation |
+| :---: | :---: |
+| ![Simulated robot in the furnished reception area with robot-camera inset and lidar panel](./images/autonomous-robot-environment/reception.png) | ![Simulated office corridor with a cat ahead](./images/autonomous-robot-environment/corridor.png) |
+| Furnished reception, camera inset, lidar and navigation telemetry. | Open doorways and a dynamic obstacle. |
 
-![Simulated robot in the furnished reception area, with robot-camera inset and lidar panel](./images/autonomous-robot-environment/reception.png)
+| Sitting obstacle | Laboratory robot-camera view |
+| :---: | :---: |
+| ![Simulated robot facing a sitting cat in the corridor](./images/autonomous-robot-environment/cat_sitting.png) | ![Robot camera view of laboratory cabinets, a green goal marker, and lidar](./images/autonomous-robot-environment/lab_robot_camera.png) |
+| Obstacle from the external and robot-camera views. | Low-mounted camera view of the lab and goal marker. |
 
-Reception scene showing the robot, camera inset, lidar panel, and navigation telemetry.
+![Cat near the goal from the robot camera](./images/autonomous-robot-environment/robot_camera_cat.png)
 
-### Corridor navigation
-
-![Simulated robot in an office corridor with a cat ahead, camera inset, and lidar panel](./images/autonomous-robot-environment/corridor.png)
-
-Corridor scene with open doorways and a cat obstacle ahead.
-
-### Sitting cat obstacle
-
-![Simulated robot facing a sitting cat in the corridor](./images/autonomous-robot-environment/cat_sitting.png)
-
-A sitting cat in front of the robot, shown in both the external view and camera inset.
-
-### Robot-camera view of the laboratory
-
-![Robot-camera view of laboratory cabinets, a green goal marker, and lidar panel](./images/autonomous-robot-environment/lab_robot_camera.png)
-
-Low-mounted camera view of the laboratory and goal marker.
-
-### Cat visible from the robot camera
-
-![Robot-camera view of a cat near the laboratory goal marker](./images/autonomous-robot-environment/robot_camera_cat.png)
-
-Camera view of a cat near the goal marker, with navigation telemetry and lidar visualization.
+*Camera view of the goal marker and a cat, with navigation telemetry and lidar visualization.*
 
 ## Status and Evaluation
+
+[![Simulated hybrid controller: 57 of 60 goals versus 54 of 60 map-enabled baseline; 19 of 20 held-out goals and zero observed hybrid collisions](./images/portfolio/navigation-benchmark.svg)](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
 
 The project supports local navigation experiments and controller development. The public benchmark records 129 training and test runs across 13 model families. The best hybrid controller reached 57 of 60 goals with zero collisions in these simulated tests (19 of 20 on the held-out exam), compared with 54 of 60 for the map-enabled rule-based baseline.
 
@@ -58,3 +71,7 @@ Python, MuJoCo, Gymnasium, NumPy, Numba, Pygame, pytest.
 - [Training and evaluation report](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html)
 - [Source repository](https://github.com/CS-Ponkoj/Autonomous-Robot-Environment)
 - [Portfolio case study](https://ponkoj.com/case-studies/autonomous-robot-environment)
+
+---
+
+[↑ Back to project portfolio](../projects.md) · [Research record](../research.md) · [Experience](../experience.md) · [Profile home](../README.md)
