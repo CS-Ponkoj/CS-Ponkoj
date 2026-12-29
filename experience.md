@@ -1,28 +1,30 @@
 # Professional Experience
 
-[Back to README](./README.md) · [Projects](./projects.md) · [Research](./research.md) · [Full résumé](https://ponkoj.com/resume)
+**[Home](./README.md) · [Projects](./projects.md) · [Research](./research.md) · [Experience](./experience.md)** · [Website](https://ponkoj.com/) · [Résumé](https://ponkoj.com/resume)
 
 My work spans AI/ML research, intelligent learning systems, production machine learning, biomedical forecasting, geospatial intelligence, business intelligence, and data platforms.
+
+![Selected applied engineering outcomes: 426,759 referrals, 50% less calibration effort, 4M+ property records, 15% improvement in retention](./docs/images/portfolio/experience.svg)
 
 ## Experience Snapshot
 
 | Period | Role | Organization | Focus |
 |---|---|---|---|
-| Aug 2022–Present | Graduate Research Assistant | University of Nevada, Reno | NSF-funded AI, automated evaluation, LLM tutoring, robotics simulation |
-| Aug 2025–Present | Graduate Teaching Assistant | University of Nevada, Reno | Python, data science, machine learning fundamentals |
-| Mar 2026–Jul 2026 | Business Intelligence Developer, Part Time | Tahoe Forest Health System | Healthcare BI, SQL, ETL, Microsoft Fabric |
-| Jan 2024–May 2024 | AI Software Engineer Intern | Consynsys Technologies | Biomedical time-series ML, optimization, cloud AI |
-| Jun 2021–Aug 2022 | Machine Learning Engineer / Data Team Lead | Softwrd Ltd | Property valuation, computer vision, geospatial ML |
-| Apr 2020–May 2021 | Business Intelligence Analyst | Truck Lagbe | Retention, supply-demand analysis, Tableau |
-| Mar 2019–Mar 2020 | Data Analyst | Creatino | Analytics, Power BI, product and campaign insights |
-| Sep 2019–Dec 2020 | Teaching Assistant | BRAC University | Instruction, curriculum, assessment, student support |
+| Aug 2022–Present | [Graduate Research Assistant](#graduate-research-assistant) | University of Nevada, Reno | NSF-funded AI, automated evaluation, LLM tutoring, robotics simulation |
+| Aug 2025–Present | [Graduate Teaching Assistant](#graduate-teaching-assistant) | University of Nevada, Reno | Python, data science, machine learning fundamentals |
+| Mar 2026–Jul 2026 | [Business Intelligence Developer, Part Time](#business-intelligence-developer-part-time) | Tahoe Forest Health System | Healthcare BI, SQL, ETL, Microsoft Fabric |
+| Jan 2024–May 2024 | [AI Software Engineer Intern](#ai-software-engineer-intern) | Consynsys Technologies | Biomedical time-series ML, optimization, cloud AI |
+| Jun 2021–Aug 2022 | [Machine Learning Engineer / Data Team Lead](#machine-learning-engineer--data-team-lead) | Softwrd Ltd | Property valuation, computer vision, geospatial ML |
+| Apr 2020–May 2021 | [Business Intelligence Analyst](#business-intelligence-analyst) | Truck Lagbe | Retention, supply-demand analysis, Tableau |
+| Mar 2019–Mar 2020 | [Data Analyst](#data-analyst) | Creatino | Analytics, Power BI, product and campaign insights |
+| Sep 2019–Dec 2020 | [Teaching Assistant](#teaching-assistant) | BRAC University | Instruction, curriculum, assessment, student support |
 
 ## Graduate Research Assistant
 
 **University of Nevada, Reno · Reno, Nevada · Aug 2022–Present**
 
 - Developed an NSF-funded AI/ML learning and assessment platform integrating Python-based automated evaluation, telemetry, supervised ML, guardrailed LLM tutoring, and personalized analytics; the platform continues to evolve, with experimental evaluation in progress.
-- Delivered six versioned assignments, server-side Python/ROS 2 grading, quizzes, an input playground, and Instructor Studio with participant-coded research exports.
+- Delivered two current ROS 2 Jazzy assignments plus six earlier Python/ROS 2 exercises, server-side grading, quizzes, an input playground, and Instructor Studio with participant-coded research exports.
 - Evolved Robotics Programming Lab with a FastAPI backend, Flutter frontend, PostgreSQL data, and a separate code sandbox; automated tests remain the grading authority and AI tutoring is optional.
 - Applied Q-learning, PPO, and DQN methods and contributed to world-model/video-generation training and sim-to-real transfer research.
 - Collected and analyzed physical-robot HRI data using NAO, ROS, speech recognition, NLP, spoken responses, and interaction logging.
@@ -32,7 +34,7 @@ My work spans AI/ML research, intelligent learning systems, production machine l
 - Developed ROS2 and Gazebo simulation and feedback workflows for robotics education.
 - Collaborated with faculty, students, and NSF stakeholders on use-case selection, design evaluation, demonstrations, peer-reviewed papers, and technical presentations.
 
-**Evidence:** [AI-assisted robotics case study](./docs/ai-assisted-robotics-platform.md) · [IEEE FIE paper](https://doi.org/10.1109/FIE61694.2024.10893417)
+**Evidence:** [AI-assisted robotics case study](./docs/ai-assisted-robotics-platform.md) · [Live app](https://rpl.ponkoj.com/app) · [IEEE FIE paper](https://doi.org/10.1109/FIE61694.2024.10893417) · [Navigation benchmark](https://cs-ponkoj.github.io/Autonomous-Robot-Environment/report.html) · [HRI preprint](https://arxiv.org/abs/2403.14293)
 
 ## Graduate Teaching Assistant
 
@@ -51,6 +53,8 @@ My work spans AI/ML research, intelligent learning systems, production machine l
 - Gathered reporting requirements, documented business logic, validated metrics, tested outputs, and supported delivery from analysis through deployment and production support.
 - Built, automated, and troubleshot ETL and data-quality workflows across cloud sources, databases, and information systems.
 - Developed on-premises database and ETL solutions supporting Microsoft Fabric data-lake integration with data governance, access control, and privacy-aware analytics.
+
+**Evidence:** [Healthcare and BI case study](./docs/business-intelligence-data-analytics.md). The 98.38% figure measures completeness of originally missing specialty values, not model or clinical accuracy.
 
 ## AI Software Engineer Intern
 
@@ -103,7 +107,7 @@ My work spans AI/ML research, intelligent learning systems, production machine l
 
 ## Education
 
-- **Ph.D. in Computer Science**, University of Nevada, Reno · 2022–Present · CGPA 3.87 · Expected completion: Fall 2026
+- **Ph.D. in Computer Science**, University of Nevada, Reno · 2022–Present · CGPA 3.87 · Expected completion: Spring 2027
 - **M.S. in Computer Science**, University of Nevada, Reno · 2022–2024 · CGPA 3.87
 - **B.S. in Computer Science**, BRAC University · 2016–2020 · CGPA 3.60
 
@@ -114,3 +118,7 @@ My work spans AI/ML research, intelligent learning systems, production machine l
 - 1st Runner-Up, IEEE COVID-19 Combatants Unification Competition (2020)
 - NASA Space Apps Challenge Finalist (2019)
 - Leadership experience as a data-team lead, student-association president, research seminar organizer, and IoT/data mentor
+
+---
+
+[↑ Profile home](./README.md) · [Projects & case studies](./projects.md) · [Research](./research.md) · [Full résumé](https://ponkoj.com/resume)
